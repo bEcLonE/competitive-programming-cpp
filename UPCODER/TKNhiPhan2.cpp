@@ -1,3 +1,5 @@
+// thu thach ko dung lowerbound =)) 
+
 #include <bits/stdc++.h>
 using namespace std;
 typedef long long ll;
@@ -26,10 +28,10 @@ int main()
     cin >> n >> x;
     for (int i = 0; i < n; i++)
         cin >> a[i];
-    if (bs(0, n, x) == -1)
+    if (bs(0, n - 1, x) == -1)
         cout << -1;
     else{
-        int ind = bs(0, n, x);
+        int ind = bs(0, n - 1, x);
         for (int i = ind; i < n; i++){
             if (a[i] == x)
                 cout << i << " ";
